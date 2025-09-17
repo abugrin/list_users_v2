@@ -2,11 +2,8 @@
 API клиент для работы с Яндекс 360 Directory API.
 """
 
-import asyncio
-import time
-from typing import List, Dict, Any, Optional, AsyncGenerator
+from typing import Dict, Any, Optional, AsyncGenerator
 from dataclasses import dataclass
-from datetime import datetime
 
 import httpx
 from asyncio_throttle import Throttler

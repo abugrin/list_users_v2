@@ -2,10 +2,9 @@
 Модуль конфигурации приложения для экспорта пользователей Яндекс 360.
 """
 
-import os
 import json
 from pathlib import Path
-from typing import Optional, Dict, Any
+from typing import Optional
 import click
 from rich.console import Console
 from rich.prompt import Prompt
